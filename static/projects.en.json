@@ -176,11 +176,11 @@
         },
         {
           "t": "Publishing live",
-          "d": "The spreadsheet, published as CSV, is re-read at regular intervals by the modules, which show the time of the last update and a countdown to the next one. A fallback file takes over if the spreadsheet does not respond."
+          "d": "The spreadsheet, published as CSV, is re-read at regular intervals by the modules, which show the time of the last update and a countdown to the next one."
         },
         {
-          "t": "Readability",
-          "d": "The majority bar compares the seats won with the 2024 result, and a high-contrast switch thickens outlines and colours for readers who need it."
+          "t": "Readability and accessibility",
+          "d": "The map must not be the only way into the results. Below each module, an expandable table lists every state, seat by seat, with the previous result, as a real HTML table that screen readers can navigate. The map carries a text description of the results, each update is announced to screen readers, and a high-contrast switch thickens outlines and colours. The majority bar compares the seats won with the 2024 result."
         }
       ],
       "stack": [
@@ -189,7 +189,8 @@
         "AP · CNN · NBC · NYT",
         "Google Sheets",
         "Svelte",
-        "SVG"
+        "SVG",
+        "Accessibility"
       ],
       "credits": "Sources: Associated Press and official state counts."
     }
