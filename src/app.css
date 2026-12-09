@@ -58,8 +58,7 @@ html[data-theme="dark"] {
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { background: var(--paper); transition: background .3s ease;
-  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; scroll-behavior: smooth; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 body {
   background: var(--paper);
   color: var(--ink);
@@ -134,9 +133,9 @@ a { color: inherit; text-decoration: none; }
 .hero { padding-top: clamp(52px, 9vw, 110px); padding-bottom: var(--section-gap); }
 .hero__name {
   font-family: var(--mono); text-transform: var(--label-transform);
-  letter-spacing: var(--label-tracking); font-size: 13px; font-weight: 500;
-  color: var(--muted); margin-bottom: clamp(20px, 3vw, 30px);
-  display: inline-flex; align-items: center; gap: 12px;
+  letter-spacing: var(--label-tracking); font-size: clamp(15px, 1.5vw, 19px); font-weight: 600;
+  color: var(--ink); margin-bottom: clamp(24px, 3.4vw, 36px);
+  display: inline-flex; align-items: center; gap: clamp(14px, 1.6vw, 20px);
 }
 .hero__title {
   font-size: clamp(40px, 6.4vw, 76px); max-width: 16ch; font-weight: 700;
@@ -145,7 +144,7 @@ a { color: inherit; text-decoration: none; }
 .hero__title .alt { font-style: italic; font-weight: 700; color: var(--accent); }
 .hero__portrait {
   flex: none; display: block;
-  width: clamp(36px, 3.2vw, 44px); height: clamp(36px, 3.2vw, 44px);
+  width: clamp(64px, 7vw, 96px); height: clamp(64px, 7vw, 96px);
   border-radius: 50%; object-fit: cover; object-position: center 20%;
   border: 1px solid var(--line);
 }
@@ -413,6 +412,9 @@ a { color: inherit; text-decoration: none; }
 }
 .detail__award svg { flex: none; }
 .detail__shots { margin-top: clamp(40px, 6vw, 72px); }
+.detail__video { margin-top: clamp(40px, 6vw, 72px); }
+.detail__video-frame { position: relative; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.detail__video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .detail__shots-grid { display: grid; grid-template-columns: 1fr; gap: clamp(16px, 2vw, 24px); }
 .detail__shots-grid.is-pair { grid-template-columns: 1fr 1fr; align-items: start; }
 .detail__shot-img {

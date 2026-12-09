@@ -70,6 +70,23 @@
     </div>
 
 
+    {#if project.video}
+      <figure class="detail__video reveal" use:reveal>
+        <div class="detail__video-frame">
+          <iframe
+            src={project.video.src}
+            title={project.video.title}
+            loading="lazy"
+            allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+        {#if project.video.caption}
+          <figcaption class="detail__shots-cap">{project.video.caption}</figcaption>
+        {/if}
+      </figure>
+    {/if}
+
     <figure class="detail__shots reveal" use:reveal>
       <div class="detail__shots-grid" class:is-pair={shots.length > 1}>
         {#if shots.length}

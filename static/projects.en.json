@@ -1,5 +1,625 @@
 [
   {
+    "slug": "peluche-elo-yeno",
+    "title": "What lies inside Elo Yeno, the AI talking teddy bear",
+    "type": "Investigation",
+    "cats": [
+      "Cartes",
+      "Data viz"
+    ],
+    "featured": false,
+    "url": "https://www.rtbf.be/article/quel-est-le-secret-de-cette-peluche-qui-repond-a-votre-enfant-avec-de-l-ia-on-a-disseque-le-c-ur-d-elo-yeno-voici-ce-que-nous-avons-decouvert-11823772",
+    "image": "/images/peluche-elo-yeno.jpg",
+    "image2": "/images/peluche-elo-yeno-2.jpg",
+    "thumb": "/images/peluche-elo-yeno-thumb.jpg",
+    "video": {
+      "src": "https://auvio.rtbf.be/embed/rtbf/content/media/3572761",
+      "title": "We tested Elo Yeno, the teddy bear that talks to your child with artificial intelligence",
+      "caption": "The video report published with the article (in French): the teddy bear tested, then opened up."
+    },
+    "caption": "Elo Yeno's main board and its communication module, taken out of the bear. On the right, the globe locating Lexibook, Tuya, the AWS servers in Frankfurt and the AI providers named by the brand.",
+    "date": "3 December 2026",
+    "sortDate": "2026-12-03",
+    "desc": "An AI teddy bear for children taken apart: network, app, electronics and memory.",
+    "lede": "Lexibook markets Elo Yeno as a \"secure\" AI companion. To find out what lies behind it, we followed its connections, decompiled its app, cut the bear open and read its memory. At the end of the thread: the Chinese platform Tuya, mentioned neither on the box nor in the manual.",
+    "role": "Investigation, technical analysis, map",
+    "stack": "Python · Frida · UART · Svelte · D3",
+    "data": "RTBF tests on two bears · Android app · toy memory",
+    "related": "",
+    "makingof": {
+      "intro": "The investigation works in layers, from use to electronics: what the bear answers, what it sends over the network, what its app contains, then what it has in its belly. The technical analysis was carried out with the help of the AI assistants Codex and Claude.",
+      "steps": [
+        {
+          "t": "Testing the bear like a parent",
+          "d": "Everyday questions, current affairs, sensitive topics: the bear complies, refers the child to an adult or cuts the conversation short. It sometimes names the current Belgian and French prime ministers, sometimes their predecessors. On the parents' side, the app flags \"sensitive words\" without the rule being clear."
+        },
+        {
+          "t": "Following the connections",
+          "d": "The voice picked up by the microphone is encrypted and stays unreadable. The connection data, however, reveal domain names that all lead to Tuya, a Chinese giant of connected devices, and servers hosted by Amazon Web Services in Frankfurt."
+        },
+        {
+          "t": "Decompiling the app",
+          "d": "Lexibook's Android app ships components of the Tuya platform, also used for cameras, locks and alarms, and its signing certificate explicitly mentions Tuya. Run in an Android emulator and observed with Frida, it lets us read the server's responses: history, the bear's role, alerts and long lists of words in several languages."
+        },
+        {
+          "t": "Opening the bear",
+          "d": "With scissors: foam, an octopus of wires, a button in each paw and ear, a battery, a speaker, two round screens for eyes. And a T5-E1 module from Tuya's catalogue, combining processor, memory, Wi-Fi and Bluetooth."
+        },
+        {
+          "t": "Reading the toy's memory",
+          "d": "Debug pads spotted on the board, wired to a serial adapter, give access to the boot and conversation logs, then to a full backup of the flash memory. It contains the eye animation, a 240-pixel-square GIF."
+        },
+        {
+          "t": "Rewriting the eyes",
+          "d": "After backing up the sectors involved, the neutral animation is replaced with the RTBF Actus logo, then read back for verification. A harmless hack with no effect on how the bear works, but a reminder that a connected toy is a machine that can be reprogrammed."
+        },
+        {
+          "t": "Locating the players",
+          "d": "A map on an orthographic globe, embedded in the article, places the French brand, the Chinese platform, the servers contacted during the tests and the AI providers named by Lexibook."
+        }
+      ],
+      "stack": [
+        "Codex",
+        "Claude",
+        "Android emulator",
+        "Frida",
+        "Network analysis",
+        "USB-UART adapter",
+        "Python",
+        "Svelte",
+        "D3"
+      ],
+      "credits": "Investigation, technical analysis and production: Ambroise Carton."
+    }
+  },
+  {
+    "slug": "koh-lanta",
+    "title": "Koh-Lanta: women over 40 are the first to go",
+    "type": "Scrollytelling",
+    "cats": [
+      "Data viz",
+      "Interactif",
+      "Scrollytelling"
+    ],
+    "featured": false,
+    "url": "https://www.rtbf.be/article/agisme-et-sexisme-dans-koh-lanta-comment-les-aventuriers-se-debarrassent-des-candidates-les-plus-agees-11815110",
+    "image": "/images/koh-lanta.jpg",
+    "image2": "/images/koh-lanta-2.jpg",
+    "thumb": "/images/koh-lanta-thumb.jpg",
+    "caption": "Maud, who won at 50, among the portraits of the women contestants: the oldest leave early. On the right, an early tribal council replayed ballot by ballot: five votes against Catherine, four of them from women.",
+    "date": "14 November 2026",
+    "sortDate": "2026-11-14",
+    "desc": "Thirty-three seasons of the French survival show examined: past 40, women are voted out early.",
+    "lede": "Past 40, one woman in three is among the first three players out of her season, against one man in seven. The long-form piece rebuilds every cast since 2001 and replays the first tribal councils, ballot by ballot, to show who votes against whom.",
+    "role": "Story, data analysis and web development",
+    "stack": "SvelteKit · D3 · Python",
+    "data": "Koh-Lanta wiki (Fandom) · Wikipedia · INSEE · OpenStreetMap",
+    "related": "",
+    "makingof": {
+      "intro": "The starting point is Maud, who won at 50 in 2019. The numbers say she should never have got that far. The piece shows why, relying on a single measure and on the voting ballots.",
+      "steps": [
+        {
+          "t": "Rebuilding twenty-five years of casts",
+          "d": "A Python script gathers the season tables of the Koh-Lanta wiki and Wikipedia pages: age at filming, sex, occupation, place, ranking and returns. INSEE first-name statistics settle the sex of a few contestants, OpenStreetMap and the French geographic API locate them, and every manual correction is documented."
+        },
+        {
+          "t": "A single measure",
+          "d": "After an editorial review, the story keeps one indicator: the first three people to leave the game, in chronological order checked season by season. Results are given as counts, 22 women aged 40 and over out of 65 against 14 men out of 100, never as percentages."
+        },
+        {
+          "t": "The wall of contestants",
+          "d": "The opening scrolly lays out each participation as a dot, women on the left, men on the right, the oldest on the wings. Dots switch off in the order players leave, then regroup by age and sex to reveal the gap."
+        },
+        {
+          "t": "Counting the ballots",
+          "d": "Wikipedia's voting tables are filtered to keep only collective votes. Each ballot is compared with a random vote among the targets present: women aged 40 and over receive nearly twice as many votes as their numbers would suggest, including from younger women."
+        },
+        {
+          "t": "Replaying the councils",
+          "d": "A second scrolly replays five tribal councils, ballot by ballot, each arrow coloured by the sex of the voter. The ballots are then sorted into ballot boxes of one hundred, one per group of voters."
+        },
+        {
+          "t": "Six bonus charts",
+          "d": "A final chapter gathers the regulars, where contestants come from on a map, their occupations, the winners, the audiences and an explorer of every season."
+        }
+      ],
+      "stack": [
+        "Python",
+        "Wikipedia",
+        "Fandom",
+        "INSEE",
+        "OpenStreetMap",
+        "SvelteKit",
+        "D3",
+        "Scrollytelling"
+      ],
+      "credits": "Story, data analysis and web development: Ambroise Carton."
+    }
+  },
+  {
+    "slug": "midterms-2026",
+    "title": "Midterms 2026: live results",
+    "type": "Interactive map",
+    "cats": [
+      "Cartes",
+      "Data viz",
+      "Interactif"
+    ],
+    "featured": false,
+    "url": "https://www.rtbf.be/article/elections-de-mi-mandat-aux-etats-unis-suivez-les-resultats-des-midterms-en-direct-sur-notre-carte-interactive-11809660",
+    "image": "/images/midterms-2026.jpg",
+    "image2": "/images/midterms-2026-2.jpg",
+    "thumb": "/images/midterms-2026-thumb.jpg",
+    "caption": "The House of Representatives the day after the vote, one square per seat, and the Senate, where seats up for election stand apart from those that were not.",
+    "date": "3 November 2026",
+    "sortDate": "2026-11-03",
+    "desc": "The US House and Senate, seat by seat, updated live through election night.",
+    "lede": "A map where every square is a seat, a majority bar and a card for each state: the module followed live as both chambers of Congress swung to the Democrats, compared with the 2024 results.",
+    "role": "Concept, data, development",
+    "stack": "Svelte · SVG · Google Sheets",
+    "data": "Collected by hand (AP, CNN, NBC, New York Times…) · US Census Bureau",
+    "related": "",
+    "makingof": {
+      "intro": "An American election night happens in the middle of the Belgian night, with results arriving state by state. The module had to be updated by hand, quickly and without redeploying, while staying readable for people who do not know how the districts are drawn.",
+      "steps": [
+        {
+          "t": "One square per seat",
+          "d": "The 435 districts come from the Census Bureau's cartographic boundaries, prepared in Python. Each state becomes a block of squares, one per seat, coloured by winner. The small north-eastern states are pulled out of the map and labelled so they remain clickable."
+        },
+        {
+          "t": "Two chambers, two views",
+          "d": "Each chamber has its own module, with a switch between the map and a hemicycle. A menu jumps to a state, and a card details its seats as bars next to the previous result. For the Senate, seats up for election stand apart from those that were not."
+        },
+        {
+          "t": "Collected by hand",
+          "d": "Results are collected by hand, seat by seat, from American sources: the Associated Press, CNN, NBC, the New York Times… They are then entered into a spreadsheet shared by the newsroom."
+        },
+        {
+          "t": "Publishing live",
+          "d": "The spreadsheet, published as CSV, is re-read at regular intervals by the modules, which show the time of the last update and a countdown to the next one. A fallback file takes over if the spreadsheet does not respond."
+        },
+        {
+          "t": "Readability",
+          "d": "The majority bar compares the seats won with the 2024 result, and a high-contrast switch thickens outlines and colours for readers who need it."
+        }
+      ],
+      "stack": [
+        "Python",
+        "Census TIGER",
+        "AP · CNN · NBC · NYT",
+        "Google Sheets",
+        "Svelte",
+        "SVG"
+      ],
+      "credits": "Sources: Associated Press and official state counts."
+    }
+  },
+  {
+    "slug": "collision-trains-espagne",
+    "title": "The Urda collision, minute by minute",
+    "type": "Scrollytelling",
+    "cats": [
+      "Cartes",
+      "Interactif",
+      "Scrollytelling"
+    ],
+    "featured": true,
+    "url": "https://www.rtbf.be/article/collision-de-deux-trains-en-espagne-comment-l-accident-a-t-il-pu-se-produire-notre-reconstitution-minute-par-minute-11807600",
+    "image": "/images/collision-trains-espagne.jpg",
+    "image2": "/images/collision-trains-espagne-2.jpg",
+    "thumb": "/images/collision-trains-espagne-thumb.jpg",
+    "caption": "At 8:33, the LZB signalling system fails over 63 km and both trains stop. On the right, the calibration tool: each carriage is placed by hand on the Guardia Civil's aerial photo, and the coordinates are exported straight into the scrolly's code.",
+    "date": "29 October 2026",
+    "sortDate": "2026-10-29",
+    "desc": "How a high-speed train came to crash into another train standing still, south of Madrid.",
+    "lede": "On 28 October 2026, an AVE travelling at more than 200 km/h ran into the back of an Iryo train stopped near Urda. The scrolly rebuilds the morning minute by minute, from the signalling failure to the crash, with the control centre's radio exchanges.",
+    "role": "Reconstruction, mapping, development",
+    "stack": "Svelte · D3 · Sentinel-2",
+    "data": "El País · Spanish Ministry of Transport · Guardia Civil · Copernicus Sentinel-2 · OpenStreetMap",
+    "related": "",
+    "makingof": {
+      "intro": "The day after the accident, information arrived piecemeal: timetables, the minister's statements, radio recordings, aerial photos. The scrolly puts them back on a single timeline and a single track.",
+      "steps": [
+        {
+          "t": "A timeline as a clock",
+          "d": "A timeline runs across the top of the screen, from 7:54 to 8:53. It carries the time of each step and the status of the LZB, the system that monitors signalling and train speed, which switches from \"in service\" to \"down\"."
+        },
+        {
+          "t": "The high-speed network",
+          "d": "The Madrid-Seville line is extracted from OpenStreetMap, simplified and laid over the outline of Spain, with a locator inset. The failure zone is hatched and flagged as approximate, pending the investigation."
+        },
+        {
+          "t": "Twenty-five kilometres of track",
+          "d": "The map then unfolds into a diagram: a straight track between Mora and Urda, along which both trains move and the distance between them shrinks, step by step."
+        },
+        {
+          "t": "The radio exchanges",
+          "d": "The control centre recordings made public can be played inside the text cards, with their waveform and transcript, synced to the exact moment of the story."
+        },
+        {
+          "t": "A carriage calibration tool",
+          "d": "To overlay the train diagram on the Guardia Civil's aerial images, we built a calibration tool. On the photo, you drag both ends of each carriage, the axis of the two tracks and the rail gauge, then set the width of each train's carriages. The tool exports the coordinates, which a similarity transform then converts into the diagram's frame of reference, so the drawn carriages land exactly on the photo."
+        },
+        {
+          "t": "Satellite view",
+          "d": "A Sentinel-2 image taken a week before the accident is cropped and processed in Python. It shows the curve where the crash happened, about nine kilometres west of Urda."
+        }
+      ],
+      "stack": [
+        "OpenStreetMap (Overpass)",
+        "Copernicus Sentinel-2",
+        "Python",
+        "Node.js",
+        "Calibration tool",
+        "Svelte",
+        "D3",
+        "Scrollytelling"
+      ],
+      "credits": "Article by Ambroise Carton with Barbara Boulet and AFP. Reconstruction and development: Ambroise Carton."
+    }
+  },
+  {
+    "slug": "fiche-tarifaire-gaz",
+    "title": "A gas price sheet, line by line",
+    "type": "Scrollytelling",
+    "cats": [
+      "Data viz",
+      "Interactif",
+      "Scrollytelling"
+    ],
+    "featured": false,
+    "url": "https://www.rtbf.be/article/prix-de-l-energie-que-regarder-sur-une-fiche-tarifaire-pour-faire-le-meilleur-choix-on-vous-explique-ligne-par-ligne-11789994",
+    "image": "/images/fiche-tarifaire-gaz.jpg",
+    "image2": "/images/fiche-tarifaire-gaz-2.jpg",
+    "thumb": "/images/fiche-tarifaire-gaz-thumb.jpg",
+    "caption": "The fixed-rate contract's price sheet, with the kWh price and standing charge highlighted. On the right, the starting comparison site and its hundred-euro gap between fixed and variable.",
+    "date": "25 September 2026",
+    "sortDate": "2026-09-25",
+    "desc": "A fictional family, two real contracts: what gas price sheets hide.",
+    "lede": "The Martin family has to renew its gas contract, and the comparison site shows a hundred euros between a fixed and a variable offer. The scrolly opens both price sheets and reads them line by line: monthly price, estimated annual price, market index, network costs and taxes.",
+    "role": "Concept, data, development",
+    "stack": "Svelte · D3 · SVG",
+    "data": "Suppliers' price sheets · CWaPE · CREG · Synergrid",
+    "related": "",
+    "makingof": {
+      "intro": "A price sheet is a dense document, where what matters hides in a formula at the bottom of the page. Rather than summarise it, the scrolly shows it whole and walks the reader from one line to the next.",
+      "steps": [
+        {
+          "t": "A family as a guide",
+          "d": "Two parents, two teenagers, 17,000 kWh a year: the illustrated Martin family serves as a landmark throughout. Their questions, and their doubts, structure the steps."
+        },
+        {
+          "t": "Redrawn price sheets",
+          "d": "Both suppliers, Nordigaz and Belgogaz, are fictional, but their prices come from real September 2026 sheets. Each sheet is rebuilt as components, so the scroll can zoom in and highlight every line. A thumbnail of both sheets shows where the reader is at all times."
+        },
+        {
+          "t": "The monthly price trap",
+          "d": "A variable contract's price depends on a market index, the ZTP Day-Ahead, whose monthly average is only known at the end of the month. The scrolly shows why the price at the top of the sheet uses the previous month, and how the estimated annual price is calculated."
+        },
+        {
+          "t": "The fixed costs",
+          "d": "A bar breaks the bill down into energy, network, taxes and surcharges. A chart follows the rise in network costs in Wallonia since 2022."
+        },
+        {
+          "t": "Winning or losing",
+          "d": "Examples of variable contracts that turned out well or badly for their customers, the month-by-month consumption profile and the 2022 price spike show what betting on a variable contract involves."
+        },
+        {
+          "t": "Tracking the indices",
+          "d": "The story ends with the main gas indices as small multiples and the change in fixed prices between March and September, before pointing to Décrypte's daily-updated tools."
+        }
+      ],
+      "stack": [
+        "Svelte",
+        "D3",
+        "SVG",
+        "Scrollytelling",
+        "CREG",
+        "CWaPE"
+      ],
+      "credits": "Article by Ambroise Carton with Xavier Lambert. Scrolly and development: Ambroise Carton."
+    }
+  },
+  {
+    "slug": "chaleur-ete-2026",
+    "title": "Why was summer 2026 exceptional?",
+    "type": "Scrollytelling",
+    "cats": [
+      "Cartes",
+      "Data viz",
+      "Scrollytelling"
+    ],
+    "featured": true,
+    "url": "https://www.rtbf.be/article/grand-format-pourquoi-cet-ete-2026-a-t-il-ete-exceptionnel-et-ne-le-sera-plus-tant-que-ca-11784597",
+    "image": "/images/chaleur-ete-2026.jpg",
+    "image2": "/images/chaleur-ete-2026-2.jpg",
+    "thumb": "/images/chaleur-ete-2026-thumb.jpg",
+    "caption": "The title screen of the long-form piece, over the map of Belgium. On the right, the opening, where each excess death becomes a dot and the dots form the number 2945.",
+    "date": "14 September 2026",
+    "sortDate": "2026-09-14",
+    "desc": "The hottest since 1833 in Belgium, 2,945 excess deaths, and a summer set to become ordinary.",
+    "lede": "A long-form piece told entirely through scrollytelling: no running text, only text cards laid over charts that transform as you scroll. Heat, testimonies, excess mortality, drought and wildfires, then projections up to 2100.",
+    "role": "Data, visualisation and web development",
+    "stack": "SvelteKit · D3 · Python",
+    "data": "RMI · Statbel · Sciensano · EuroMOMO · EFFIS · MAR model (ULiège)",
+    "related": "",
+    "makingof": {
+      "intro": "The art direction was set before writing a single component: one full-screen chart per chapter, which changes state rather than being replaced, and text cards of two to four lines. The text had to shrink by half to fit this format.",
+      "steps": [
+        {
+          "t": "2,945 dots",
+          "d": "Behind the numbers are human lives: that idea guided the whole project. The opening therefore represents each excess death as a dot. The dots first draw a village of similar size, Trois-Ponts, then gather to form the number 2945, even before the title. Readers grasp what the number stands for before they read it."
+        },
+        {
+          "t": "One background per chapter",
+          "d": "Data chapters sit on a light background, testimonies and mortality on a dark one, and the switch happens through a long fade while scrolling. A sticky table of contents lets readers jump between chapters."
+        },
+        {
+          "t": "The heat",
+          "d": "Daily records from the Royal Meteorological Institute give Uccle's maximum temperatures day by day, with the summer's three heatwaves highlighted. A bubble chart places each heatwave in history, by duration and intensity."
+        },
+        {
+          "t": "Excess mortality",
+          "d": "Statbel's daily deaths are compared with expected deaths, calculated from reference years. The 27 June peak is set against that of April 2020, at the height of the pandemic, then broken down by region and placed in a European context with the deviations published by EuroMOMO."
+        },
+        {
+          "t": "Drought and wildfires",
+          "d": "Cumulative rainfall in Uccle and at Mont Rigi shows the summer's deficit, and the burnt area in the Hautes Fagnes is mapped from data from the European EFFIS system."
+        },
+        {
+          "t": "Summer 2026 will become the norm",
+          "d": "Projections from the MAR regional model, provided by Xavier Fettweis (ULiège), give the number of days above 30 °C up to 2100 for eight Belgian cities, chosen by the reader. In the scenario taking shape, a summer like 2026 gradually becomes the norm."
+        }
+      ],
+      "stack": [
+        "Python",
+        "RMI",
+        "Statbel",
+        "EuroMOMO",
+        "EFFIS",
+        "MAR / CMIP6",
+        "SvelteKit",
+        "D3",
+        "Scrollytelling"
+      ],
+      "credits": "Journalists: Daphné Van Ossel and Ambroise Carton. Web development: Ambroise Carton."
+    }
+  },
+  {
+    "slug": "bush-11-septembre",
+    "title": "Where was George W. Bush on 11 September 2001?",
+    "type": "Map story",
+    "cats": [
+      "Cartes",
+      "Scrollytelling"
+    ],
+    "featured": false,
+    "url": "https://www.rtbf.be/article/ou-etait-georges-w-bush-le-11-septembre-2001-recit-d-une-cavale-presidentielle-grand-format-11782522",
+    "image": "/images/bush-11-septembre.jpg",
+    "image2": "/images/bush-11-septembre-2.jpg",
+    "thumb": "/images/bush-11-septembre-thumb.jpg",
+    "caption": "The opening of the story, then the full route of the day: Sarasota, Barksdale, Offutt and finally Washington.",
+    "date": "10 September 2026",
+    "sortDate": "2026-09-10",
+    "desc": "The president's flight on 11 September, from Florida to Washington, followed on a map.",
+    "lede": "First published in 2021, the story returns for the 25th anniversary of the attacks in an expanded version. A map follows the text hour by hour: the motorcade, then Air Force One, from Florida to Louisiana, Nebraska and finally Washington.",
+    "role": "Story and web development",
+    "stack": "SvelteKit · MapLibre GL",
+    "data": "Presidential Daily Diary · 9/11 Commission report · OpenStreetMap",
+    "related": "",
+    "makingof": {
+      "intro": "The 2021 story was one long illustrated text. The new version keeps the text and pairs it with a map that moves along with it, so the reader feels the distance covered and the wandering of that day.",
+      "steps": [
+        {
+          "t": "A route in coordinates",
+          "d": "The route is rebuilt point by point: the motorcade on Longboat Key, Emma E. Booker school, Sarasota airport, then the flights to Barksdale and Offutt air bases and the return to Washington. Each waypoint is placed at its fraction of the total route."
+        },
+        {
+          "t": "The map follows the text",
+          "d": "Each step of the story sets a time, a section of the route and a framing. On a dark MapLibre basemap, a marker, first a car then a plane, moves forward as you scroll and turns to follow the route."
+        },
+        {
+          "t": "Time and distance",
+          "d": "At the top of the map, local time and kilometres travelled update at each step, and a small globe locates the visible section within the United States."
+        },
+        {
+          "t": "Archives",
+          "d": "The text is punctuated by photos by Eric Draper, the White House photographer, and by the day's speeches, embedded from the US National Archives."
+        }
+      ],
+      "stack": [
+        "SvelteKit",
+        "MapLibre GL",
+        "CARTO",
+        "OpenStreetMap",
+        "Scrollytelling"
+      ],
+      "credits": "Story and web development: Ambroise Carton. Photos: Eric Draper, George W. Bush Presidential Library."
+    }
+  },
+  {
+    "slug": "hockey2026",
+    "title": "The Hockey World Cup as a funnel",
+    "type": "Data visualisation",
+    "cats": [
+      "Data viz",
+      "Interactif"
+    ],
+    "featured": false,
+    "url": "https://amcaw.github.io/RedDeviz/hockey2026",
+    "image": "/images/hockey2026.jpg",
+    "image2": "/images/hockey2026-2.jpg",
+    "thumb": "/images/hockey2026-thumb.jpg",
+    "caption": "The four pools sit around the outside and the tournament narrows towards the trophy. Clicking a match opens its card, quarter by quarter.",
+    "date": "15 August 2026",
+    "sortDate": "2026-08-15",
+    "desc": "Both 2026 Hockey World Cup tournaments, from the first round to the final.",
+    "lede": "A hundred matches in sixteen days, two tournaments running in parallel. The competition is drawn as a funnel: the sixteen teams of each draw enter from the outer ring and the trophy waits at the centre.",
+    "role": "Concept, data, development",
+    "stack": "Svelte 5 · SVG · Node.js",
+    "data": "International Hockey Federation (FIH)",
+    "related": "",
+    "makingof": {
+      "intro": "The 2026 World Cup is played in Belgium and the Netherlands, with a men's and a women's tournament of sixteen teams each. The two-phase format is hard to follow in a conventional bracket, hence the idea of drawing it as a funnel.",
+      "steps": [
+        {
+          "t": "A funnel rather than a bracket",
+          "d": "The four first-round pools occupy the outer ring, with each team's flag and points total. The following rings narrow the competition towards the second-phase pools, the semi-finals, then the trophy at the centre. The standings therefore read from the outside in, in the direction of progress."
+        },
+        {
+          "t": "Collecting a tournament with no API",
+          "d": "The international federation publishes its results on a tournament management platform that exposes no programming interface. A script therefore walks the pages of both competitions and extracts the pools, the hundred matches, the scorers, the cards and the statistics."
+        },
+        {
+          "t": "Two tournaments, one interface",
+          "d": "A switch moves between the men's and women's draws, with a crossfade between the two states of the circle. Flags slide from one position to the other rather than disappearing, which keeps the visual link between the two competitions."
+        },
+        {
+          "t": "The match card",
+          "d": "Clicking a match opens a side panel detailing the score quarter by quarter, the penalty corners won, the split between open-play and corner goals, then the scorers minute by minute. Clicking a flag opens the team's card."
+        },
+        {
+          "t": "Refreshing during the tournament",
+          "d": "A GitHub Action polls the results every half hour, from seven in the morning to eight in the evening and during August only. It retries up to three times on failure, and redeploys the site only when the data has changed."
+        },
+        {
+          "t": "Video highlights and accessibility",
+          "d": "The highlights published by the federation are matched to games by their pair of teams and open inside the panel. Keyboard navigation is supported, the panel traps focus while open and returns it to the originating button on close."
+        }
+      ],
+      "stack": [
+        "Svelte 5",
+        "SVG",
+        "Node.js",
+        "GitHub Actions",
+        "pym.js"
+      ],
+      "credits": "Sources: International Hockey Federation for results and video highlights."
+    }
+  },
+  {
+    "slug": "lena-aout",
+    "title": "Léna Situations, ten years of August vlogs",
+    "type": "Data visualisation",
+    "cats": [
+      "Data viz",
+      "Interactif"
+    ],
+    "featured": false,
+    "url": "https://amcaw.github.io/lenasituations/",
+    "image": "/images/lena-aout.jpg",
+    "image2": "/images/lena-aout-2.jpg",
+    "thumb": "/images/lena-aout-thumb.jpg",
+    "caption": "Each ring is a season, each sector a day of the month. Below, the takeaways, the top ten and the reconstructed subscriber curve.",
+    "date": "31 August 2026",
+    "sortDate": "2026-08-31",
+    "desc": "Ten summers of daily vlogs, 268 episodes read as a circular calendar.",
+    "lede": "One video a day, every August, for ten years. The final season ends in 2026: 268 episodes, 373 million views and 82 hours of vlog, arranged in a circular calendar where each ring is one summer.",
+    "role": "Concept, data, development",
+    "stack": "SvelteKit · D3 · Python",
+    "data": "YouTube metadata · Internet Archive",
+    "related": "",
+    "makingof": {
+      "intro": "The August vlogs are not a piece of content but a calendar ritual: a generation measured its summers by that daily appointment. The visualisation therefore had to look like a calendar, not a dashboard.",
+      "steps": [
+        {
+          "t": "One August drawn ten times",
+          "d": "The circle has thirty-one sectors, one per day of the month, and ten concentric rings, one per season. Each cell is an episode, and the gaps show at once: the first two seasons skip days, the third is the first complete one."
+        },
+        {
+          "t": "Seven readings of the same circle",
+          "d": "The colour of the cells switches between views, duration, likes, comments, publication time, tone and retention. Ring thickness can follow episode length, and a slider filters the corpus by view count."
+        },
+        {
+          "t": "Building the corpus",
+          "d": "The metadata of all 268 episodes is extracted with yt-dlp, then cross-checked against YouTube's official programming interface. A daily snapshot of the counters was started at the beginning of the last season, because it is the one piece of data no source allows you to rebuild afterwards."
+        },
+        {
+          "t": "Rebuilding a curve nobody publishes",
+          "d": "YouTube does not give the history of its subscriber count. The curve is reconstructed from 159 copies of the channel page kept by the Internet Archive between January 2018 and August 2026, each carrying the counter displayed on the day it was recorded."
+        },
+        {
+          "t": "The 20h50 appointment",
+          "d": "A polar dial places each vlog at its publication time, with orbits running from the first season at the centre to the last at the edge. It shows a fixed slot settling in, its median stabilising from 2021 onwards."
+        },
+        {
+          "t": "What the data reveals",
+          "d": "The season does not run from 1 to 31 August but from 2 August to 1 September, which changes the very axis of the visualisation. Episodes grow from eleven minutes on average to nearly thirty, and the first vlog of 2017 and the last of 2026 answer each other on the same radius of the circle."
+        }
+      ],
+      "stack": [
+        "yt-dlp",
+        "Python",
+        "Internet Archive",
+        "SvelteKit",
+        "D3",
+        "SVG"
+      ],
+      "credits": "Sources: public YouTube metadata, page snapshots kept by the Internet Archive."
+    }
+  },
+  {
+    "slug": "fagnes-aerien",
+    "title": "Aerial firefighting over the Hautes Fagnes fire",
+    "type": "Data video",
+    "cats": [
+      "Cartes",
+      "Data viz"
+    ],
+    "featured": false,
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7496467478672306176/",
+    "image": "/images/fagnes-aerien.jpg",
+    "image2": "/images/fagnes-aerien-2.jpg",
+    "thumb": "/images/fagnes-aerien-thumb.jpg",
+    "caption": "Left, four days of accumulated rotations above the fire. Right, the first evening: the shuttle between the Gileppe reservoir and the burn scar is already taking shape.",
+    "date": "19 August 2026",
+    "sortDate": "2026-08-19",
+    "desc": "Four days of aerial rotations over the Hautes Fagnes fire, condensed into two minutes.",
+    "lede": "For four days in August 2026, water bombers and helicopters shuttled above the Hautes Fagnes. Their position signals, replayed at speed over the burn scar, reveal how the response was organised.",
+    "role": "Concept, data, development",
+    "stack": "Python · ADS-B · Pillow",
+    "data": "ADS-B (adsb.lol) · Copernicus EFFIS · Esri imagery",
+    "related": "",
+    "makingof": {
+      "intro": "Aircraft broadcast their position continuously by radio. Crossing those signals with the burn scar mapped by satellite gives a reading of the firefighting effort that neither the map nor the photograph provides on its own.",
+      "steps": [
+        {
+          "t": "Two datasets overlaid",
+          "d": "The tracks come from ADS-B signals picked up by a network of volunteer receivers. The ground comes from the burnt-areas project: the destroyed zone is drawn point by point using the same glow method, over desaturated satellite imagery."
+        },
+        {
+          "t": "Isolating the emergency aircraft",
+          "d": "Belgian airspace is busy, so commercial traffic had to be set aside. Only aircraft passing within eight kilometres of the fire, below two thousand metres, and belonging to the types used by emergency services are kept: Canadair, Air Tractor, Chinook, NH90 and utility helicopters."
+        },
+        {
+          "t": "Smoothing without inventing",
+          "d": "Positions arrive at irregular intervals. They are resampled onto a four-second grid with curve interpolation, so that speed reads continuously. Beyond three minutes without a signal, no position is invented and the track simply breaks."
+        },
+        {
+          "t": "A trail that persists",
+          "d": "Each frame combines two layers: a bright trail fading behind the aircraft, and a long-exposure layer that never clears. The first shows the movement of the moment, the second accumulates the rotations and reveals the corridors being flown."
+        },
+        {
+          "t": "Naming the anchor points",
+          "d": "The bodies of water where aircraft reload are annotated, along with the forward base for the bombers at Spa and the airfields the reinforcements come from, with their distance to the fire. Without those markers, the back-and-forth would stay unreadable."
+        },
+        {
+          "t": "Condensing four days",
+          "d": "Each frame of the video stands for ten seconds of flight, compressing a real hour into six seconds. Periods with no air activity are removed and the on-screen clock keeps local time, so the rhythm of the days stays legible."
+        }
+      ],
+      "stack": [
+        "ADS-B (adsb.lol)",
+        "Python",
+        "Pillow",
+        "GeoJSON",
+        "Copernicus EFFIS",
+        "ffmpeg"
+      ],
+      "credits": "Sources: ADS-B signals via adsb.lol, burnt areas Copernicus EMS / EFFIS, imagery Esri and Maxar."
+    }
+  },
+  {
     "slug": "burned-europe",
     "title": "Burned Europe, wildfires as firefly cartography",
     "type": "Map poster",
@@ -72,7 +692,7 @@
       "Data viz",
       "Interactif"
     ],
-    "featured": true,
+    "featured": false,
     "url": "https://amcaw.github.io/svelte-fires/",
     "image": "/images/feux-europe.jpg",
     "image2": "/images/feux-europe-2.jpg",
@@ -243,7 +863,6 @@
         "SvelteKit",
         "D3 · TopoJSON",
         "GitHub Actions",
-        "Cloudflare Pages",
         "pym.js"
       ],
       "credits": "Sources: RMI observations, ERA5 (Copernicus), AQICN."
@@ -318,7 +937,7 @@
       "Data viz",
       "Interactif"
     ],
-    "featured": true,
+    "featured": false,
     "url": "https://amcaw.github.io/RedDeviz/tdf2026",
     "image": "/images/tdf2026.jpg",
     "image2": "/images/tdf2026-2.jpg",
