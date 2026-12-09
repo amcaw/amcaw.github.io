@@ -1,5 +1,625 @@
 [
   {
+    "slug": "peluche-elo-yeno",
+    "title": "Ce que cache Elo Yeno, la peluche qui parle avec de l'IA",
+    "type": "Enquête",
+    "cats": [
+      "Cartes",
+      "Data viz"
+    ],
+    "featured": false,
+    "url": "https://www.rtbf.be/article/quel-est-le-secret-de-cette-peluche-qui-repond-a-votre-enfant-avec-de-l-ia-on-a-disseque-le-c-ur-d-elo-yeno-voici-ce-que-nous-avons-decouvert-11823772",
+    "image": "/images/peluche-elo-yeno.jpg",
+    "image2": "/images/peluche-elo-yeno-2.jpg",
+    "thumb": "/images/peluche-elo-yeno-thumb.jpg",
+    "video": {
+      "src": "https://auvio.rtbf.be/embed/rtbf/content/media/3572761",
+      "title": "On a testé Elo Yeno, la peluche qui parle à votre enfant avec de l'intelligence artificielle",
+      "caption": "Le reportage vidéo diffusé avec l'article : la peluche testée, puis ouverte."
+    },
+    "caption": "La carte principale d'Elo Yeno et son module de communication, sortie du ventre de la peluche. À droite, le globe qui situe Lexibook, Tuya, les serveurs AWS de Francfort et les fournisseurs d'IA cités par la marque.",
+    "date": "3 décembre 2026",
+    "sortDate": "2026-12-03",
+    "desc": "Une peluche IA pour enfants passée au crible : réseau, application, électronique et mémoire.",
+    "lede": "Lexibook présente Elo Yeno comme son compagnon IA « sécurisé ». Pour savoir ce qu'il y a derrière, nous avons suivi ses connexions, décompilé son application, découpé la peluche et lu sa mémoire. Au bout du fil : la plateforme chinoise Tuya, que ni l'emballage ni la notice ne mentionnent.",
+    "role": "Enquête, analyse technique, carte",
+    "stack": "Python · Frida · UART · Svelte · D3",
+    "data": "Tests RTBF sur deux peluches · application Android · mémoire du jouet",
+    "related": "",
+    "makingof": {
+      "intro": "L'enquête procède par couches, de l'usage à l'électronique : ce que la peluche répond, ce qu'elle envoie sur le réseau, ce que contient son application, puis ce qu'elle a dans le ventre. L'analyse technique a été menée avec l'aide des assistants IA Codex et Claude.",
+      "steps": [
+        {
+          "t": "Tester la peluche comme un parent",
+          "d": "Questions banales, actualité, sujets sensibles : la peluche s'exécute, renvoie vers un adulte ou coupe court. Elle cite tantôt les bons Premiers ministres belge et français, tantôt leurs prédécesseurs. Côté parents, l'application signale des « mots sensibles » sans que la règle soit claire."
+        },
+        {
+          "t": "Suivre les connexions",
+          "d": "La voix captée par le micro part chiffrée et reste illisible. Les données de connexion, elles, laissent apparaître des noms de domaine qui mènent tous à Tuya, géant chinois des objets connectés, et des serveurs hébergés chez Amazon Web Services à Francfort."
+        },
+        {
+          "t": "Décompiler l'application",
+          "d": "L'application Android de Lexibook embarque des composants de la plateforme Tuya, utilisés aussi pour des caméras, des serrures ou des alarmes, et son certificat de signature mentionne explicitement Tuya. Lancée dans un émulateur Android et observée avec Frida, elle laisse lire les réponses du serveur : historique, rôle de la peluche, alertes et longues listes de mots en plusieurs langues."
+        },
+        {
+          "t": "Ouvrir la peluche",
+          "d": "Aux ciseaux : de la mousse, une pieuvre de fils, un bouton par patte et par oreille, une batterie, un haut-parleur, deux écrans ronds pour les yeux. Et un module T5-E1, au catalogue de Tuya, qui réunit processeur, mémoire, Wi-Fi et Bluetooth."
+        },
+        {
+          "t": "Lire la mémoire du jouet",
+          "d": "Des contacts de débogage repérés sur la carte, reliés à un adaptateur série, donnent accès aux journaux de démarrage et des conversations, puis à une sauvegarde complète de la mémoire flash. On y retrouve l'animation des yeux, un GIF de 240 pixels de côté."
+        },
+        {
+          "t": "Réécrire les yeux",
+          "d": "Après sauvegarde des secteurs concernés, l'animation neutre est remplacée par le logo de RTBF Actus, puis relue pour vérification. Un piratage anodin, sans effet sur le fonctionnement de la peluche, mais qui montre qu'un jouet connecté reste une machine que l'on peut reprogrammer."
+        },
+        {
+          "t": "Situer les acteurs",
+          "d": "Une carte sur un globe orthographique, intégrée à l'article, place la marque française, la plateforme chinoise, les serveurs contactés pendant les tests et les fournisseurs d'IA cités par Lexibook."
+        }
+      ],
+      "stack": [
+        "Codex",
+        "Claude",
+        "Émulateur Android",
+        "Frida",
+        "Analyse réseau",
+        "Adaptateur USB-UART",
+        "Python",
+        "Svelte",
+        "D3"
+      ],
+      "credits": "Enquête, analyse technique et réalisation : Ambroise Carton."
+    }
+  },
+  {
+    "slug": "koh-lanta",
+    "title": "Koh-Lanta : les candidates de 40 ans et plus, premières écartées",
+    "type": "Scrollytelling",
+    "cats": [
+      "Data viz",
+      "Interactif",
+      "Scrollytelling"
+    ],
+    "featured": false,
+    "url": "https://www.rtbf.be/article/agisme-et-sexisme-dans-koh-lanta-comment-les-aventuriers-se-debarrassent-des-candidates-les-plus-agees-11815110",
+    "image": "/images/koh-lanta.jpg",
+    "image2": "/images/koh-lanta-2.jpg",
+    "thumb": "/images/koh-lanta-thumb.jpg",
+    "caption": "Maud, gagnante à 50 ans, parmi les portraits des aventurières : les plus âgées sortent tôt. À droite, un premier conseil rejoué bulletin par bulletin : cinq voix contre Catherine, dont quatre de femmes.",
+    "date": "14 novembre 2026",
+    "sortDate": "2026-11-14",
+    "desc": "Trente-trois saisons passées au crible : passé 40 ans, les aventurières sont écartées d'entrée.",
+    "lede": "Passé 40 ans, une candidate sur trois fait partie des trois premiers sortis de sa saison, contre un homme sur sept. Le grand format reconstitue tous les castings depuis 2001 et rejoue les premiers conseils, bulletin par bulletin, pour montrer qui vote contre qui.",
+    "role": "Récit, analyse data et développement web",
+    "stack": "SvelteKit · D3 · Python",
+    "data": "Wiki Koh-Lanta (Fandom) · Wikipédia · INSEE · OpenStreetMap",
+    "related": "",
+    "makingof": {
+      "intro": "Le point de départ est Maud, gagnante à 50 ans en 2019. Les chiffres disent qu'elle n'aurait pas dû aller si loin. Le grand format montre pourquoi, en s'appuyant sur une seule mesure et sur les bulletins de vote.",
+      "steps": [
+        {
+          "t": "Reconstituer vingt-cinq ans de castings",
+          "d": "Un script Python agrège les tableaux de saison du wiki Koh-Lanta et des pages Wikipédia : âge au tournage, sexe, métier, lieu, classement et retours. Les prénoms de l'INSEE tranchent le sexe de quelques candidats, OpenStreetMap et l'API géographique française les localisent, et chaque correction manuelle est documentée."
+        },
+        {
+          "t": "Une seule mesure",
+          "d": "Après relecture, le récit ne garde qu'un indicateur : les trois premières personnes à quitter le jeu, dans l'ordre chronologique vérifié saison par saison. Les résultats sont donnés en comptes, 22 femmes de 40 ans et plus sur 65 contre 14 hommes sur 100, jamais en pourcentages."
+        },
+        {
+          "t": "Le mur des aventuriers",
+          "d": "Le scrolly d'ouverture dispose chaque participation en point, femmes à gauche, hommes à droite, les plus âgés sur les ailes. Les points s'éteignent dans l'ordre des sorties, puis se regroupent par âge et par sexe pour faire apparaître l'écart."
+        },
+        {
+          "t": "Compter les bulletins",
+          "d": "Les tableaux de vote de Wikipédia sont filtrés pour ne garder que les scrutins collectifs. Chaque bulletin est comparé à un vote au hasard parmi les cibles présentes : les femmes de 40 ans et plus reçoivent près de deux fois plus de voix que leur nombre ne le laisserait attendre, y compris de la part de femmes plus jeunes."
+        },
+        {
+          "t": "Rejouer les conseils",
+          "d": "Un second scrolly rejoue cinq conseils, bulletin par bulletin, chaque flèche colorée selon le sexe de la personne qui vote. Les bulletins se rangent ensuite dans des urnes de cent, une par groupe de votants."
+        },
+        {
+          "t": "Six graphiques en bonus",
+          "d": "Un chapitre final rassemble les habitués, les origines des candidats sur une carte, leurs métiers, les vainqueurs, les audiences et un explorateur de toutes les saisons."
+        }
+      ],
+      "stack": [
+        "Python",
+        "Wikipédia",
+        "Fandom",
+        "INSEE",
+        "OpenStreetMap",
+        "SvelteKit",
+        "D3",
+        "Scrollytelling"
+      ],
+      "credits": "Récit, analyse data et développement web : Ambroise Carton."
+    }
+  },
+  {
+    "slug": "midterms-2026",
+    "title": "Midterms 2026 : les résultats en direct",
+    "type": "Carte interactive",
+    "cats": [
+      "Cartes",
+      "Data viz",
+      "Interactif"
+    ],
+    "featured": false,
+    "url": "https://www.rtbf.be/article/elections-de-mi-mandat-aux-etats-unis-suivez-les-resultats-des-midterms-en-direct-sur-notre-carte-interactive-11809660",
+    "image": "/images/midterms-2026.jpg",
+    "image2": "/images/midterms-2026-2.jpg",
+    "thumb": "/images/midterms-2026-thumb.jpg",
+    "caption": "La Chambre des représentants au lendemain du scrutin, un carré par siège, et le Sénat, où les sièges en jeu se distinguent de ceux qui n'étaient pas renouvelés.",
+    "date": "3 novembre 2026",
+    "sortDate": "2026-11-03",
+    "desc": "Chambre et Sénat américains, siège par siège, actualisés en direct pendant la nuit électorale.",
+    "lede": "Une carte où chaque carré est un siège, une barre de majorité et une fiche par État : le module a suivi en direct le basculement des deux chambres du Congrès vers les démocrates, avec la comparaison aux élections de 2024.",
+    "role": "Concept, data, développement",
+    "stack": "Svelte · SVG · Google Sheets",
+    "data": "Relevé manuel (AP, CNN, NBC, New York Times…) · US Census Bureau",
+    "related": "",
+    "makingof": {
+      "intro": "Une nuit électorale américaine se suit en heure belge, en pleine nuit, avec des résultats qui tombent État par État. Le module devait pouvoir être mis à jour à la main, vite et sans redéploiement, tout en restant lisible pour qui ne connaît pas le découpage des districts.",
+      "steps": [
+        {
+          "t": "Un carré par siège",
+          "d": "Les 435 districts viennent des limites cartographiques du Census Bureau, préparées en Python. Chaque État devient un bloc de carrés, un par siège, coloré selon le vainqueur. Les petits États du Nord-Est sont sortis de la carte et étiquetés pour rester cliquables."
+        },
+        {
+          "t": "Deux chambres, deux vues",
+          "d": "Chaque chambre a son module, avec une bascule entre la carte et un hémicycle. Un menu mène à un État, et une fiche détaille ses sièges en barres à côté du résultat précédent. Pour le Sénat, les sièges en jeu se distinguent de ceux qui n'étaient pas renouvelés."
+        },
+        {
+          "t": "Un relevé manuel",
+          "d": "Les résultats sont relevés à la main, siège par siège, sur des sources américaines : Associated Press, CNN, NBC, le New York Times… Ils sont ensuite saisis dans un tableur partagé par la rédaction."
+        },
+        {
+          "t": "Publication en direct",
+          "d": "Le tableur publié au format CSV est relu à intervalle régulier par les modules, qui affichent l'heure de la dernière mise à jour et un compte à rebours avant la suivante. Un fichier de secours prend le relais si le tableur ne répond pas."
+        },
+        {
+          "t": "Lisibilité",
+          "d": "La barre de majorité compare les sièges acquis au résultat de 2024, et un interrupteur de contraste renforcé épaissit les contours et les couleurs pour les lecteurs qui en ont besoin."
+        }
+      ],
+      "stack": [
+        "Python",
+        "Census TIGER",
+        "AP · CNN · NBC · NYT",
+        "Google Sheets",
+        "Svelte",
+        "SVG"
+      ],
+      "credits": "Sources : Associated Press et décomptes officiels des États."
+    }
+  },
+  {
+    "slug": "collision-trains-espagne",
+    "title": "Collision d'Urda : la reconstitution minute par minute",
+    "type": "Scrollytelling",
+    "cats": [
+      "Cartes",
+      "Interactif",
+      "Scrollytelling"
+    ],
+    "featured": true,
+    "url": "https://www.rtbf.be/article/collision-de-deux-trains-en-espagne-comment-l-accident-a-t-il-pu-se-produire-notre-reconstitution-minute-par-minute-11807600",
+    "image": "/images/collision-trains-espagne.jpg",
+    "image2": "/images/collision-trains-espagne-2.jpg",
+    "thumb": "/images/collision-trains-espagne-thumb.jpg",
+    "caption": "À 8h33, le système de signalisation LZB tombe en panne sur 63 km et les deux trains s'arrêtent. À droite, l'outil de calage : chaque voiture se place à la main sur la photo aérienne de la Guardia Civil, et les coordonnées s'exportent directement dans le code du scrolly.",
+    "date": "29 octobre 2026",
+    "sortDate": "2026-10-29",
+    "desc": "Comment un train à grande vitesse a pu percuter un autre train à l'arrêt, au sud de Madrid.",
+    "lede": "Le 28 octobre 2026, un AVE lancé à plus de 200 km/h percute l'arrière d'un train Iryo immobilisé près d'Urda. Le scrolly reconstitue la matinée minute par minute, de la panne de la signalisation jusqu'au choc, avec les échanges radio du centre de contrôle.",
+    "role": "Reconstitution, cartographie, développement",
+    "stack": "Svelte · D3 · Sentinel-2",
+    "data": "El País · ministère espagnol des Transports · Guardia Civil · Copernicus Sentinel-2 · OpenStreetMap",
+    "related": "",
+    "makingof": {
+      "intro": "Au lendemain de l'accident, les éléments arrivent en ordre dispersé : horaires, déclarations du ministre, enregistrements radio, photos aériennes. Le scrolly les remet sur une seule ligne de temps et sur une seule voie.",
+      "steps": [
+        {
+          "t": "Une frise qui sert d'horloge",
+          "d": "Une frise court en haut de l'écran, de 7h54 à 8h53. Elle porte l'heure de chaque étape et l'état du LZB, le système qui surveille la signalisation et la vitesse des trains, qui passe de « en service » à « en panne »."
+        },
+        {
+          "t": "Le réseau à grande vitesse",
+          "d": "La ligne Madrid-Séville est extraite d'OpenStreetMap, simplifiée puis posée sur le contour de l'Espagne, avec un médaillon de localisation. La zone de panne est hachurée et signalée comme approximative, en attendant l'enquête."
+        },
+        {
+          "t": "Vingt-cinq kilomètres de voie",
+          "d": "La carte se déplie ensuite en schéma : une voie droite entre Mora et Urda, sur laquelle les deux trains avancent et la distance qui les sépare se réduit, étape après étape."
+        },
+        {
+          "t": "Les échanges radio",
+          "d": "Les enregistrements du centre de contrôle rendus publics s'écoutent dans les cartes de texte, avec leur forme d'onde et leur transcription, calés sur le moment exact du récit."
+        },
+        {
+          "t": "Un outil de calage des wagons",
+          "d": "Pour superposer le schéma des trains aux images aériennes de la Guardia Civil, nous avons développé un outil de calage. Sur la photo, on fait glisser les deux bouts de chaque voiture, l'axe des deux voies et l'écartement des rails, puis on règle la largeur des voitures de chaque train. L'outil exporte les coordonnées, qu'une transformation de similitude convertit ensuite dans le repère du schéma : les wagons dessinés tombent ainsi pile sur la photo."
+        },
+        {
+          "t": "Vue satellite",
+          "d": "Une image Sentinel-2 prise une semaine avant l'accident est découpée et traitée en Python. Elle montre la courbe où le choc s'est produit, à environ neuf kilomètres à l'ouest d'Urda."
+        }
+      ],
+      "stack": [
+        "OpenStreetMap (Overpass)",
+        "Copernicus Sentinel-2",
+        "Python",
+        "Node.js",
+        "Outil de calage",
+        "Svelte",
+        "D3",
+        "Scrollytelling"
+      ],
+      "credits": "Article signé Ambroise Carton avec Barbara Boulet et l'AFP. Reconstitution et développement : Ambroise Carton."
+    }
+  },
+  {
+    "slug": "fiche-tarifaire-gaz",
+    "title": "Une fiche tarifaire de gaz, ligne par ligne",
+    "type": "Scrollytelling",
+    "cats": [
+      "Data viz",
+      "Interactif",
+      "Scrollytelling"
+    ],
+    "featured": false,
+    "url": "https://www.rtbf.be/article/prix-de-l-energie-que-regarder-sur-une-fiche-tarifaire-pour-faire-le-meilleur-choix-on-vous-explique-ligne-par-ligne-11789994",
+    "image": "/images/fiche-tarifaire-gaz.jpg",
+    "image2": "/images/fiche-tarifaire-gaz-2.jpg",
+    "thumb": "/images/fiche-tarifaire-gaz-thumb.jpg",
+    "caption": "La fiche du contrat fixe, prix du kWh et redevance mis en évidence. À droite, le comparateur de départ et ses cent euros d'écart entre le fixe et le variable.",
+    "date": "25 septembre 2026",
+    "sortDate": "2026-09-25",
+    "desc": "Une famille fictive, deux vrais contrats : ce que cachent les fiches tarifaires du gaz.",
+    "lede": "La famille Martin doit renouveler son contrat de gaz, et le comparateur affiche cent euros d'écart entre un fixe et un variable. Le scrolly ouvre les deux fiches tarifaires et les lit ligne par ligne : prix mensuel, prix annuel estimé, indice de marché, coûts de réseau et taxes.",
+    "role": "Concept, data, développement",
+    "stack": "Svelte · D3 · SVG",
+    "data": "Fiches tarifaires des fournisseurs · CWaPE · CREG · Synergrid",
+    "related": "",
+    "makingof": {
+      "intro": "Une fiche tarifaire est un document dense, où l'essentiel se cache dans une formule en bas de page. Plutôt que de la résumer, le scrolly la montre en entier et promène le lecteur d'une ligne à l'autre.",
+      "steps": [
+        {
+          "t": "Une famille pour fil rouge",
+          "d": "Deux parents, deux ados, 17.000 kWh par an : la famille Martin, dessinée, sert de repère tout au long du récit. Leurs questions, et leurs doutes, structurent les étapes."
+        },
+        {
+          "t": "Des fiches redessinées",
+          "d": "Les deux fournisseurs sont fictifs, Nordigaz et Belgogaz, mais leurs prix sont relevés sur de vraies fiches de septembre 2026. Chaque fiche est reconstruite en composants, ce qui permet de zoomer et de surligner chaque ligne au défilement. Une miniature des deux fiches indique en permanence où l'on se trouve."
+        },
+        {
+          "t": "Le piège du prix mensuel",
+          "d": "Le prix d'un contrat variable dépend d'un indice de marché, le ZTP Day-Ahead, dont la moyenne du mois n'est connue qu'à la fin du mois. Le scrolly montre pourquoi le prix affiché en haut de la fiche reprend le mois précédent, et comment est calculé le prix annuel estimé."
+        },
+        {
+          "t": "Les postes incompressibles",
+          "d": "Une barre décompose la facture entre énergie, réseau, taxes et surcharges. Un graphique suit la hausse des coûts de réseau en Wallonie depuis 2022."
+        },
+        {
+          "t": "Gagnant ou perdant",
+          "d": "Des exemples de contrats variables qui ont tourné à l'avantage ou au désavantage de leurs clients, le profil de consommation mois par mois et la flambée de 2022 montrent ce que le pari du variable implique."
+        },
+        {
+          "t": "Suivre les indices",
+          "d": "Le récit se termine sur les principaux indices du gaz en petits multiples et sur l'évolution des prix fixes entre mars et septembre, avant de renvoyer vers les outils de Décrypte mis à jour chaque jour."
+        }
+      ],
+      "stack": [
+        "Svelte",
+        "D3",
+        "SVG",
+        "Scrollytelling",
+        "CREG",
+        "CWaPE"
+      ],
+      "credits": "Article signé Ambroise Carton avec Xavier Lambert. Scrolly et développement : Ambroise Carton."
+    }
+  },
+  {
+    "slug": "chaleur-ete-2026",
+    "title": "Pourquoi l'été 2026 a-t-il été exceptionnel ?",
+    "type": "Scrollytelling",
+    "cats": [
+      "Cartes",
+      "Data viz",
+      "Scrollytelling"
+    ],
+    "featured": true,
+    "url": "https://www.rtbf.be/article/grand-format-pourquoi-cet-ete-2026-a-t-il-ete-exceptionnel-et-ne-le-sera-plus-tant-que-ca-11784597",
+    "image": "/images/chaleur-ete-2026.jpg",
+    "image2": "/images/chaleur-ete-2026-2.jpg",
+    "thumb": "/images/chaleur-ete-2026-thumb.jpg",
+    "caption": "L'écran titre du grand format, sur la carte de Belgique. À droite, l'ouverture, où chaque décès en excès devient un point et les points forment le chiffre 2945.",
+    "date": "14 septembre 2026",
+    "sortDate": "2026-09-14",
+    "desc": "Le plus chaud depuis 1833 en Belgique, 2945 décès en excès, et un été qui deviendra ordinaire.",
+    "lede": "Un grand format entièrement en scrollytelling : pas de texte courant, seulement des cartes de texte posées sur des graphiques qui se transforment au défilement. La chaleur, les témoignages, la surmortalité, la sécheresse et les incendies, puis les projections jusqu'en 2100.",
+    "role": "Data, visualisation et développement web",
+    "stack": "SvelteKit · D3 · Python",
+    "data": "IRM · Statbel · Sciensano · EuroMOMO · EFFIS · modèle MAR (ULiège)",
+    "related": "",
+    "makingof": {
+      "intro": "La direction artistique a été fixée avant d'écrire le moindre composant : un graphique plein écran par chapitre, qui change d'état plutôt que d'être remplacé, et des cartes de texte de deux à quatre lignes. Le texte a dû fondre de moitié pour tenir dans ce format.",
+      "steps": [
+        {
+          "t": "2945 points",
+          "d": "Derrière les chiffres, il y a des vies humaines : c'est l'idée qui a guidé tout le projet. L'ouverture représente donc chaque décès en excès par un point. Les points dessinent d'abord un village de taille comparable, Trois-Ponts, puis se rassemblent pour former le chiffre 2945, avant même le titre. Le lecteur mesure ce que représente ce nombre avant de le lire."
+        },
+        {
+          "t": "Un fond par chapitre",
+          "d": "Les chapitres de données sont sur fond clair, les témoignages et la surmortalité sur fond sombre, et le passage de l'un à l'autre se fait par un long fondu au défilement. Un sommaire collant permet de sauter d'un chapitre à l'autre."
+        },
+        {
+          "t": "La chaleur",
+          "d": "Les relevés quotidiens de l'IRM donnent les maxima d'Uccle jour par jour, avec les trois vagues de l'été mises en évidence. Un graphique en bulles replace chaque vague de chaleur dans l'histoire, selon sa durée et son intensité."
+        },
+        {
+          "t": "La surmortalité",
+          "d": "Les décès quotidiens de Statbel sont comparés aux décès attendus, calculés à partir d'années de référence. Le pic du 27 juin est mis face à celui d'avril 2020, en pleine pandémie, puis décliné par région et replacé dans l'Europe grâce aux écarts publiés par EuroMOMO."
+        },
+        {
+          "t": "Sécheresse et incendies",
+          "d": "Les cumuls de précipitations à Uccle et au Mont Rigi montrent le déficit de l'été, et l'emprise brûlée des Hautes Fagnes est cartographiée à partir des données du système européen EFFIS."
+        },
+        {
+          "t": "L'été 2026 deviendra la norme",
+          "d": "Les projections du modèle régional MAR, fournies par Xavier Fettweis (ULiège), donnent le nombre de jours à plus de 30 °C jusqu'en 2100 pour huit villes belges, au choix du lecteur. Dans le scénario qui se profile, un été comme celui de 2026 devient progressivement la norme."
+        }
+      ],
+      "stack": [
+        "Python",
+        "IRM",
+        "Statbel",
+        "EuroMOMO",
+        "EFFIS",
+        "MAR / CMIP6",
+        "SvelteKit",
+        "D3",
+        "Scrollytelling"
+      ],
+      "credits": "Journalistes : Daphné Van Ossel et Ambroise Carton. Développement web : Ambroise Carton."
+    }
+  },
+  {
+    "slug": "bush-11-septembre",
+    "title": "Où était George W. Bush le 11 septembre 2001 ?",
+    "type": "Récit cartographique",
+    "cats": [
+      "Cartes",
+      "Scrollytelling"
+    ],
+    "featured": false,
+    "url": "https://www.rtbf.be/article/ou-etait-georges-w-bush-le-11-septembre-2001-recit-d-une-cavale-presidentielle-grand-format-11782522",
+    "image": "/images/bush-11-septembre.jpg",
+    "image2": "/images/bush-11-septembre-2.jpg",
+    "thumb": "/images/bush-11-septembre-thumb.jpg",
+    "caption": "L'ouverture du récit, puis le trajet complet de la journée : Sarasota, Barksdale, Offutt et enfin Washington.",
+    "date": "10 septembre 2026",
+    "sortDate": "2026-09-10",
+    "desc": "La cavale présidentielle du 11 septembre, de la Floride à Washington, suivie sur une carte.",
+    "lede": "Publié une première fois en 2021, le récit revient pour les vingt-cinq ans des attentats dans une version augmentée. Une carte accompagne le texte heure par heure : le cortège, puis Air Force One, de la Floride à la Louisiane, au Nebraska et enfin à Washington.",
+    "role": "Récit et développement web",
+    "stack": "SvelteKit · MapLibre GL",
+    "data": "Journal quotidien du président · rapport de la Commission sur le 11 septembre · OpenStreetMap",
+    "related": "",
+    "makingof": {
+      "intro": "Le récit de 2021 tenait en un long texte illustré. La nouvelle version garde le texte et lui adosse une carte qui avance avec lui, pour que le lecteur sente la distance parcourue et l'errance de cette journée.",
+      "steps": [
+        {
+          "t": "Un trajet en coordonnées",
+          "d": "Le parcours est reconstitué point par point : le cortège sur Longboat Key, l'école Emma E. Booker, l'aéroport de Sarasota, puis les vols vers les bases de Barksdale et d'Offutt et le retour à Washington. Chaque jalon est placé à sa fraction du trajet total."
+        },
+        {
+          "t": "La carte suit le texte",
+          "d": "Chaque étape du récit fixe une heure, une portion du trajet et un cadrage. Sur un fond sombre MapLibre, un marqueur, voiture puis avion, avance au défilement et s'oriente dans le sens de la route."
+        },
+        {
+          "t": "Heure et distance",
+          "d": "En haut de la carte, l'heure locale et les kilomètres parcourus se mettent à jour à chaque étape, et un petit globe situe la portion visible dans les États-Unis."
+        },
+        {
+          "t": "Archives",
+          "d": "Le texte est ponctué des photos d'Eric Draper, photographe de la Maison-Blanche, et des discours du jour, intégrés depuis les Archives nationales américaines."
+        }
+      ],
+      "stack": [
+        "SvelteKit",
+        "MapLibre GL",
+        "CARTO",
+        "OpenStreetMap",
+        "Scrollytelling"
+      ],
+      "credits": "Récit et développement web : Ambroise Carton. Photos : Eric Draper, George W. Bush Presidential Library."
+    }
+  },
+  {
+    "slug": "hockey2026",
+    "title": "La Coupe du monde de hockey en entonnoir",
+    "type": "Visualisation de données",
+    "cats": [
+      "Data viz",
+      "Interactif"
+    ],
+    "featured": false,
+    "url": "https://amcaw.github.io/RedDeviz/hockey2026",
+    "image": "/images/hockey2026.jpg",
+    "image2": "/images/hockey2026-2.jpg",
+    "thumb": "/images/hockey2026-thumb.jpg",
+    "caption": "Les quatre poules occupent le pourtour et le tournoi se resserre vers le trophée. Un clic sur un match ouvre sa fiche, quart par quart.",
+    "date": "15 août 2026",
+    "sortDate": "2026-08-15",
+    "desc": "Les deux tournois de la Coupe du monde de hockey 2026, du premier tour à la finale.",
+    "lede": "Cent matchs en seize jours, deux tournois menés en parallèle. La compétition est dessinée comme un entonnoir : les seize équipes de chaque tableau entrent par le pourtour et le trophée attend au centre.",
+    "role": "Concept, data, développement",
+    "stack": "Svelte 5 · SVG · Node.js",
+    "data": "Fédération internationale de hockey (FIH)",
+    "related": "",
+    "makingof": {
+      "intro": "La Coupe du monde 2026 se joue en Belgique et aux Pays-Bas, avec un tournoi masculin et un tournoi féminin de seize équipes chacun. Le format à deux phases est difficile à suivre dans un tableau classique, d'où l'idée de le représenter comme un entonnoir.",
+      "steps": [
+        {
+          "t": "Un entonnoir plutôt qu'un tableau",
+          "d": "Les quatre poules du premier tour occupent le pourtour du cercle, avec le drapeau et le total de points de chaque équipe. Les anneaux suivants resserrent la compétition vers les poules de deuxième phase, les demi-finales, puis le trophée au centre. Le classement se lit donc de l'extérieur vers l'intérieur, dans le sens de la progression."
+        },
+        {
+          "t": "Récupérer une compétition sans API",
+          "d": "La fédération internationale publie ses résultats sur une plateforme de gestion de tournoi qui n'expose aucune interface de programmation. Un script parcourt donc les pages des deux compétitions et en extrait les poules, les cent matchs, les buteurs, les cartons et les statistiques."
+        },
+        {
+          "t": "Deux tournois, une seule interface",
+          "d": "Un sélecteur bascule entre les tableaux masculin et féminin, avec un fondu enchaîné entre les deux états du cercle. Les drapeaux glissent d'une position à l'autre plutôt que de disparaître, ce qui garde le lien visuel entre les deux compétitions."
+        },
+        {
+          "t": "La fiche de match",
+          "d": "Un clic sur un match ouvre un panneau latéral qui détaille le score quart par quart, les penalty-corners obtenus, la répartition des buts entre jeu ouvert et corners, puis les buteurs minute par minute. Un clic sur un drapeau ouvre la fiche de l'équipe."
+        },
+        {
+          "t": "Rafraîchissement pendant le tournoi",
+          "d": "Une GitHub Action interroge les résultats toutes les demi-heures, de sept heures à vingt heures et pendant le seul mois d'août. Elle réessaie jusqu'à trois fois en cas d'échec, et ne redéploie le site que si les données ont changé."
+        },
+        {
+          "t": "Résumés vidéo et accessibilité",
+          "d": "Les résumés publiés par la fédération sont rapprochés des matchs par leur paire d'équipes et s'ouvrent dans le panneau. La navigation au clavier est prise en charge, le panneau piège le focus tant qu'il est ouvert et le rend au bouton d'origine à la fermeture."
+        }
+      ],
+      "stack": [
+        "Svelte 5",
+        "SVG",
+        "Node.js",
+        "GitHub Actions",
+        "pym.js"
+      ],
+      "credits": "Sources : Fédération internationale de hockey pour les résultats et les résumés vidéo."
+    }
+  },
+  {
+    "slug": "lena-aout",
+    "title": "Léna Situations, dix ans de vlogs d'août",
+    "type": "Visualisation de données",
+    "cats": [
+      "Data viz",
+      "Interactif"
+    ],
+    "featured": false,
+    "url": "https://amcaw.github.io/lenasituations/",
+    "image": "/images/lena-aout.jpg",
+    "image2": "/images/lena-aout-2.jpg",
+    "thumb": "/images/lena-aout-thumb.jpg",
+    "caption": "Chaque anneau est une saison, chaque secteur un jour du mois. En dessous, les enseignements, le top dix et la courbe d'abonnés reconstituée.",
+    "date": "31 août 2026",
+    "sortDate": "2026-08-31",
+    "desc": "Dix étés de vlogs quotidiens, 268 épisodes lus dans un calendrier circulaire.",
+    "lede": "Une vidéo par jour, chaque mois d'août, pendant dix ans. La dernière saison s'achève en 2026 : 268 épisodes, 373 millions de vues et 82 heures de vlog, rangés dans un calendrier circulaire où chaque anneau est un été.",
+    "role": "Concept, data, développement",
+    "stack": "SvelteKit · D3 · Python",
+    "data": "Métadonnées YouTube · Internet Archive",
+    "related": "",
+    "makingof": {
+      "intro": "Les vlogs d'août ne sont pas un contenu mais un rituel de calendrier : une génération a mesuré ses étés à ce rendez-vous quotidien. La visualisation devait donc ressembler à un calendrier, pas à un tableau de bord.",
+      "steps": [
+        {
+          "t": "Un mois d'août dessiné dix fois",
+          "d": "Le cercle compte trente et un secteurs, un par jour du mois, et dix anneaux concentriques, un par saison. Chaque case est un épisode, et les trous se voient tout de suite : les deux premières saisons sautent des jours, la troisième est la première complète."
+        },
+        {
+          "t": "Sept lectures du même cercle",
+          "d": "La couleur des cases bascule entre les vues, la durée, les likes, les commentaires, l'heure de publication, le ton et la rétention. L'épaisseur des anneaux peut suivre la durée des épisodes, et un curseur filtre le corpus par nombre de vues."
+        },
+        {
+          "t": "Constituer le corpus",
+          "d": "Les métadonnées des 268 épisodes sont extraites avec yt-dlp, puis recoupées avec l'interface de programmation officielle de YouTube. Un relevé quotidien des compteurs a été lancé dès le début de la dernière saison, parce que c'est la seule donnée qu'aucune source ne permet de reconstituer après coup."
+        },
+        {
+          "t": "Reconstituer une courbe que personne ne publie",
+          "d": "YouTube ne donne pas l'historique du nombre d'abonnés. La courbe est reconstruite à partir de 159 copies de la page de la chaîne conservées par l'Internet Archive entre janvier 2018 et août 2026, chacune portant le compteur affiché le jour de son enregistrement."
+        },
+        {
+          "t": "Le rendez-vous de 20h50",
+          "d": "Un cadran polaire place chaque vlog à son heure de publication, les orbites allant de la première saison au centre à la dernière au bord. Il montre l'installation progressive d'un horaire fixe, dont la médiane se stabilise à partir de 2021."
+        },
+        {
+          "t": "Ce que la donnée révèle",
+          "d": "La saison ne court pas du 1er au 31 août mais du 2 août au 1er septembre, ce qui change l'axe même de la visualisation. Les épisodes passent de onze minutes en moyenne à près de trente, et le premier vlog de 2017 comme le dernier de 2026 se répondent sur le même rayon du cercle."
+        }
+      ],
+      "stack": [
+        "yt-dlp",
+        "Python",
+        "Internet Archive",
+        "SvelteKit",
+        "D3",
+        "SVG"
+      ],
+      "credits": "Sources : métadonnées publiques YouTube, copies de page conservées par l'Internet Archive."
+    }
+  },
+  {
+    "slug": "fagnes-aerien",
+    "title": "Les moyens aériens sur l'incendie des Hautes Fagnes",
+    "type": "Vidéo de données",
+    "cats": [
+      "Cartes",
+      "Data viz"
+    ],
+    "featured": false,
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7496467478672306176/",
+    "image": "/images/fagnes-aerien.jpg",
+    "image2": "/images/fagnes-aerien-2.jpg",
+    "thumb": "/images/fagnes-aerien-thumb.jpg",
+    "caption": "À gauche, quatre jours de rotations accumulées au-dessus du feu. À droite, le premier soir : la navette entre le lac de la Gileppe et la zone brûlée se dessine déjà.",
+    "date": "19 août 2026",
+    "sortDate": "2026-08-19",
+    "desc": "Quatre jours de rotations aériennes sur l'incendie des Hautes Fagnes, condensés en deux minutes.",
+    "lede": "Pendant quatre jours d'août 2026, bombardiers d'eau et hélicoptères ont fait la navette au-dessus des Hautes Fagnes. Leurs signaux de position, rejoués en accéléré sur la surface brûlée, donnent à voir l'organisation des secours.",
+    "role": "Concept, data, développement",
+    "stack": "Python · ADS-B · Pillow",
+    "data": "ADS-B (adsb.lol) · Copernicus EFFIS · imagerie Esri",
+    "related": "",
+    "makingof": {
+      "intro": "Les avions diffusent en continu leur position par radio. En croisant ces signaux avec la surface brûlée relevée par satellite, on obtient une lecture de la lutte contre l'incendie que ni la carte ni la photo ne donnent seules.",
+      "steps": [
+        {
+          "t": "Deux jeux de données superposés",
+          "d": "Les trajectoires proviennent des signaux ADS-B captés par un réseau de récepteurs bénévoles. Le sol vient du projet sur les surfaces brûlées : la zone détruite est dessinée point par point selon la même méthode de lueur, sur une image satellite désaturée."
+        },
+        {
+          "t": "Isoler les aéronefs des secours",
+          "d": "Le ciel belge est chargé, il fallait donc écarter le trafic commercial. Ne sont retenus que les appareils passant à moins de huit kilomètres du foyer, sous deux mille mètres, et appartenant aux types utilisés par les secours : Canadair, Air Tractor, Chinook, NH90 et hélicoptères de manœuvre."
+        },
+        {
+          "t": "Lisser sans inventer",
+          "d": "Les positions arrivent à intervalles irréguliers. Elles sont rééchantillonnées sur une grille de quatre secondes avec une interpolation en courbe, pour que la vitesse se lise de façon continue. Au-delà de trois minutes sans signal, aucune position n'est inventée et la trace s'interrompt."
+        },
+        {
+          "t": "Une trace qui persiste",
+          "d": "Chaque image combine deux couches : une traînée vive qui s'estompe derrière l'appareil, et une couche de pose longue qui ne s'efface jamais. La première montre le mouvement du moment, la seconde accumule les rotations et fait apparaître les couloirs empruntés."
+        },
+        {
+          "t": "Nommer les points d'appui",
+          "d": "Les plans d'eau où les appareils se ravitaillent sont annotés, tout comme la base avancée des bombardiers à Spa et les terrains d'où viennent les renforts, avec leur distance au feu. Sans ces repères, les allers-retours resteraient illisibles."
+        },
+        {
+          "t": "Condenser quatre jours",
+          "d": "Chaque image de la vidéo représente dix secondes de vol, ce qui comprime une heure réelle en six secondes. Les périodes sans activité aérienne sont retirées et l'horloge à l'écran garde l'heure locale, si bien que le rythme des journées reste lisible."
+        }
+      ],
+      "stack": [
+        "ADS-B (adsb.lol)",
+        "Python",
+        "Pillow",
+        "GeoJSON",
+        "Copernicus EFFIS",
+        "ffmpeg"
+      ],
+      "credits": "Sources : signaux ADS-B via adsb.lol, surfaces brûlées Copernicus EMS / EFFIS, imagerie Esri et Maxar."
+    }
+  },
+  {
     "slug": "burned-europe",
     "title": "Burned Europe, les feux en cartographie firefly",
     "type": "Affiche cartographique",
@@ -72,7 +692,7 @@
       "Data viz",
       "Interactif"
     ],
-    "featured": true,
+    "featured": false,
     "url": "https://amcaw.github.io/svelte-fires/",
     "image": "/images/feux-europe.jpg",
     "image2": "/images/feux-europe-2.jpg",
@@ -243,7 +863,6 @@
         "SvelteKit",
         "D3 · TopoJSON",
         "GitHub Actions",
-        "Cloudflare Pages",
         "pym.js"
       ],
       "credits": "Sources : observations IRM, ERA5 (Copernicus), AQICN."
@@ -318,7 +937,7 @@
       "Data viz",
       "Interactif"
     ],
-    "featured": true,
+    "featured": false,
     "url": "https://amcaw.github.io/RedDeviz/tdf2026",
     "image": "/images/tdf2026.jpg",
     "image2": "/images/tdf2026-2.jpg",
