@@ -176,11 +176,11 @@
         },
         {
           "t": "Publication en direct",
-          "d": "Le tableur publié au format CSV est relu à intervalle régulier par les modules, qui affichent l'heure de la dernière mise à jour et un compte à rebours avant la suivante. Un fichier de secours prend le relais si le tableur ne répond pas."
+          "d": "Le tableur publié au format CSV est relu à intervalle régulier par les modules, qui affichent l'heure de la dernière mise à jour et un compte à rebours avant la suivante."
         },
         {
-          "t": "Lisibilité",
-          "d": "La barre de majorité compare les sièges acquis au résultat de 2024, et un interrupteur de contraste renforcé épaissit les contours et les couleurs pour les lecteurs qui en ont besoin."
+          "t": "Lisibilité et accessibilité",
+          "d": "La carte ne doit pas être le seul accès aux résultats. Sous chaque module, un tableau à déplier reprend tous les États, siège par siège, avec le résultat précédent, dans un vrai tableau HTML lisible par les lecteurs d'écran. La carte porte une description textuelle des résultats, chaque mise à jour est annoncée vocalement, et un interrupteur de contraste renforcé épaissit les contours et les couleurs. La barre de majorité, elle, compare les sièges acquis au résultat de 2024."
         }
       ],
       "stack": [
@@ -189,7 +189,8 @@
         "AP · CNN · NBC · NYT",
         "Google Sheets",
         "Svelte",
-        "SVG"
+        "SVG",
+        "Accessibilité"
       ],
       "credits": "Sources : Associated Press et décomptes officiels des États."
     }
